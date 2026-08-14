@@ -1,22 +1,17 @@
-DEEPAK SINGH 'PREMI' — PREMIUM WEBSITE V2
-=============================================
-
+DEEPAK SINGH 'PREMI' — PREMIUM V3
+======================================
 Files:
 - index.html
 - css/style.css
 - js/script.js
-- assets/11 original uploaded images
+- assets/ (11 supplied photos)
 
-How to run:
-1. Extract the ZIP.
-2. Keep the folder structure unchanged.
-3. Open index.html in Chrome.
-4. For best results, upload the whole folder to your hosting/Vercel/Netlify.
+Open index.html in a browser. Upload the complete folder to Vercel, Netlify or GitHub Pages.
+The website uses the supplied images locally, so the gallery works without an image-hosting service.
 
-Social links included:
+Social links:
 YouTube: https://www.youtube.com/@deepaksinghpremi
-Instagram: https://www.instagram.com/deepaksinghpremi/
-Facebook: supplied share link in the page.
+Instagram: https://www.instagram.com/deepaksinghpremi
+Email: deepaksinghpremikavi@gmail.com
 
-Note:
-The profile copy is based on information supplied by the client/user. Verify professional titles, awards and other factual claims before public launch.
+Note: Profile wording is based on information supplied by the client. Verify professional titles, awards and project credits before publishing as official claims.
